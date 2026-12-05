@@ -472,8 +472,9 @@
   },
   {
     "id": "c178085349851241",
-    "name": "Eddie & Missy Buchanan",
+    "name": "Eddie Buchanan",
     "addr1": "1800 Ashcroft St. NW",
+    "addr2": "",
     "city": "Palm Bay",
     "state": "FL",
     "zip": "32907",
