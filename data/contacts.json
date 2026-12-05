@@ -239,6 +239,9 @@
       "2025": {
         "sent": true,
         "received": true
+      },
+      "2026": {
+        "received": true
       }
     }
   },
