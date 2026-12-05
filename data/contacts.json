@@ -362,8 +362,9 @@
   },
   {
     "id": "c178085349851229",
-    "name": "Lori & Doug Lockhart",
+    "name": "Lori Lockhart",
     "addr1": "256 E Interlake Blvd.",
+    "addr2": "",
     "city": "Lake Placid",
     "state": "FL",
     "zip": "33852",
