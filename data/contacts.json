@@ -308,7 +308,12 @@
     "state": "OH",
     "zip": "45432",
     "country": "",
-    "notes": ""
+    "notes": "",
+    "years": {
+      "2026": {
+        "skip": true
+      }
+    }
   },
   {
     "id": "c178085349851225",
