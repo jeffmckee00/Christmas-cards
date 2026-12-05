@@ -685,7 +685,8 @@
     "state": "FL",
     "zip": "32909",
     "country": "",
-    "notes": ""
+    "notes": "",
+    "archived": true
   },
   {
     "id": "c178085349851260",
