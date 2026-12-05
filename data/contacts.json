@@ -520,7 +520,12 @@
     "state": "AZ",
     "zip": "85383",
     "country": "",
-    "notes": ""
+    "notes": "",
+    "years": {
+      "2026": {
+        "skip": true
+      }
+    }
   },
   {
     "id": "c178085349851241",
