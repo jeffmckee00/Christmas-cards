@@ -945,7 +945,8 @@
     "state": "NY",
     "zip": "12801",
     "country": "",
-    "notes": ""
+    "notes": "",
+    "archived": true
   },
   {
     "id": "c178085349851283",
