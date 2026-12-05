@@ -57,7 +57,12 @@
     "state": "FL",
     "zip": "32754",
     "country": "",
-    "notes": ""
+    "notes": "",
+    "years": {
+      "2026": {
+        "skip": true
+      }
+    }
   },
   {
     "id": "c17808534985125",
